@@ -11,17 +11,6 @@ shows you the price, builds it and buys the vehicles. Everything is controlled f
 
 </div>
 
-> [!CAUTION]
-> # 🚂 PLAY IT LIVE NOW!
-> ### This script runs on my **public OpenTTD server!**
->
-> | | |
-> |---|---|
-> | 🎮 **Server name** | `OpenTTD 16 Beta` |
-> | 🌐 **IP address** | `62.238.53.187:3979` |
-> | ⚠️ **Required version** | **Latest OpenTTD 16 test build** |
->
-> 👉 **Multiplayer → search `OpenTTD 16 Beta` → JOIN!**
 
 
 **Quick start:**
