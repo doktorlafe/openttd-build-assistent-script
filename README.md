@@ -5,7 +5,6 @@ shows you the price, builds it and buys the vehicles. Everything is controlled f
 
 <div align="center">
 
-![LIVE](https://img.shields.io/badge/🔴%20LIVE-SERVER%20ONLINE-red?style=for-the-badge)
 ![OpenTTD](https://img.shields.io/badge/OpenTTD-16%20Beta-orange?style=for-the-badge)
 ![Game Script](https://img.shields.io/badge/Game%20Script-ACTIVE-brightgreen?style=for-the-badge)
 
